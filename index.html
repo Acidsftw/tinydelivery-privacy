@@ -14,6 +14,8 @@
   section.lang { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 8px 20px 20px; margin-bottom: 28px; }
   h1 { font-size: 1.6rem; margin: 18px 0 4px; } h2 { font-size: 1.15rem; margin-top: 1.8em; color: var(--accent); }
   a { color: #b8480b; } code { font-size: .92em; }
+  h1, a, code { overflow-wrap: anywhere; }
+  section:target { scroll-margin-block: 16px; }
   .small { color: var(--soft); font-size: .9rem; }
   .table { overflow-x: auto; }
   table { border-collapse: collapse; width: 100%; min-width: 520px; font-size: .95rem; }
@@ -24,88 +26,82 @@
 <body>
 <div class="bar"></div>
 <main>
-<section class="lang">
+<section class="lang" id="en" lang="en">
 <h1>Tiny Delivery – Privacy Policy</h1>
-<p class="small">Last updated: 4 December 2026 · <a href="#de">Deutsche Fassung weiter unten</a></p>
-
-<p>Tiny Delivery ("the game", package <code>com.acidsstudio.tinydelivery</code>) is published by Acids Studio.
-This page explains which data is processed when you play.</p>
+<p class="small">Updated 12 December 2026 · <a href="#de" lang="de">Zur deutschen Fassung</a></p>
+<p>You can load parcels, drive and build up your company offline. Tiny Delivery requires no game account. Ads and purchases depend on your version and region. If your version does not include them, the related services are inactive.</p>
 
 <h2>Who is responsible</h2>
-<p>Acids Studio, the games brand of Acids Media, Jan Saurer<br>E-mail: <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a><br>Postal address and further details: <a href="https://acidsmedia.de/impressum.html">legal notice (Impressum)</a></p>
+<p>Acids Studio, the games brand of Acids Media, Jan Saurer<br>
+<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> · <a href="https://acidsmedia.de/impressum.html">Address and legal notice</a><br>
+Android package <code>com.acidsstudio.tinydelivery</code></p>
 
-<h2>The short version</h2>
-<ul>
-  <li>The game has no account and no registration. We do not ask for your name, e-mail address, contacts, photos or location.</li>
-  <li>The game contains no ads, no in-app purchases and no analytics or tracking.</li>
-  <li>Your progress (contracts, stars, coins, vehicles, upgrades, paint jobs, daily shift, weekly league and settings such as sound, steering and graphics) is stored only on your device.</li>
-  <li>The game does not need an internet connection and sends nothing to us. We do not run servers that collect your data.</li>
-  <li>The weekly league ranks you against computer-controlled couriers. Your results are not sent anywhere and no other players see them.</li>
-  <li>The game is not directed at children under 13.</li>
-</ul>
+<h2>What stays on your device</h2>
+<p>Your save holds your progress, balance, vehicles, upgrades, styles, collection, shift, league, best times, language and other settings. League rivals are computer controlled. We do not publish your results. The app can count actions locally, such as opening the shop, viewing a video or completing a purchase. We do not send these counters or your save to a studio analytics service.</p>
+<p>Clearing app data or uninstalling the game removes this local information and your progress. Keep your save if you wish to keep playing. The store can restore eligible purchases separately.</p>
 
-<h2>Engine and store</h2>
-<p>The game is built with the Unity engine. Unity Technologies may receive basic technical data from the app (such as
-device model, operating system and crash information) to keep the engine working. The game is distributed through Google Play;
-Google processes data for downloads and updates under its own privacy policy:
-<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2>Ads and your choices</h2>
+<p>Versions with ads use Google AdMob. You choose whether to watch a video for an in-game benefit. An ad may also appear between deliveries. Remove Ads turns off these between-job ads. Optional videos remain available when offered.</p>
+<p>Before requesting ads, the game checks privacy requirements with Google's User Messaging Platform (UMP). Where a choice is required, a form explains the purposes and partners. You can accept, decline or manage your choices and keep playing. Where available, go to <strong>Settings → Privacy → Privacy options</strong> to review or withdraw consent. The choice is stored on the device. Withdrawal applies to future processing. Depending on your choices and region, you may see limited or non-personalised ads or no ads.</p>
+<p>Google and the ad technology providers listed in the form may process your IP address (which can indicate your approximate region), advertising ID, app set ID, other device or account identifiers where applicable, device and app details, consent signals, ad views, taps, video completion and diagnostic data such as crash or performance reports. The purposes include selecting, serving and measuring ads, limiting repetition, providing the promised reward, security and preventing fraud. Tiny Delivery does not request GPS or device location permission. The ad SDK's device location collection is disabled.</p>
+<p>On iOS, where applicable, Apple’s App Tracking Transparency (ATT) prompt separately controls tracking across other companies’ apps or sites. You can refuse and keep playing. You can change that choice under <strong>Settings → Privacy &amp; Security → Tracking</strong> on the device.</p>
+<p>Read <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data from partner apps</a> and <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">what the Android ads SDK processes</a>.</p>
 
-<h2>Storage and deletion</h2>
-<p>Your game progress is stored on your device and is deleted when you clear the app data or uninstall the game. Since we hold
-no personal data on servers of our own, there is nothing we could delete for you there. You can still write to us at any time.</p>
+<h2>Purchases</h2>
+<p>Google Play or, on iOS, Apple’s App Store handles payment. Optional one-time purchases can remove between-job ads or unlock vehicle paint designs. We do not receive your payment card or banking details. The game checks the store’s purchase record (product, purchase status and proof of purchase) to verify, unlock and restore the correct feature and detect refunds. We do not keep a separate customer or receipt database. The store keeps its transaction history under its own rules. Deleting your save does not delete store records.</p>
+<p>To restore a purchase, use the same store account, connect to the internet and select <strong>Settings → Restore purchases</strong> where purchases are supported. Please do not send us payment details or purchase codes.</p>
 
-<h2>Children</h2>
-<p>The game is intended for players aged 13 and older and is not directed at children.</p>
+<h2>Engine, downloads and links</h2>
+<p>The game uses the Unity engine. Technical data, for example device type, operating system and performance information, may be processed by Unity for operation and stability. The app stores process downloads and updates. Opening an external link loads a website in your browser. The host of this page, GitHub Pages, receives the connection data needed for that request, including your IP address.</p>
+<p>Read the privacy notices from <a href="https://unity.com/legal/privacy-policy">Unity</a>, <a href="https://policies.google.com/privacy?hl=en">Google</a>, <a href="https://www.apple.com/legal/privacy/en-ww/">Apple</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
 
-<h2>Your rights</h2>
-<p>Under the GDPR you have the right of access, rectification, erasure, restriction, data portability and objection, and the
-right to lodge a complaint with a data protection authority. Write to us at
-<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>.</p>
+<h2>Purposes, legal grounds and retention</h2>
+<p>Where the GDPR applies, we process data needed to deliver the game, handle a requested purchase and provide contract support under Article 6(1)(b). We rely on consent for optional device access and processing that needs your permission, including personalised advertising where offered (Article 6(1)(a) and, in Germany, section 25(1) TDDDG). Necessary storage and access for services you request are covered by section 25(2) TDDDG where applicable. Security, fraud prevention and handling general enquiries are our legitimate interests under Article 6(1)(f). Statutory record-keeping may require processing under Article 6(1)(c).</p>
+<p>If you write to us, we use your address and message to answer you. We keep correspondence only as long as needed for your request, legal claims or required retention periods. External providers explain their own storage periods, including <a href="https://policies.google.com/technologies/retention?hl=en">Google’s retention rules</a>. They may process data outside the European Economic Area, including in the United States. Where required, transfers rely on an adequacy decision or safeguards such as standard contractual clauses. See <a href="https://policies.google.com/privacy/frameworks?hl=en">Google’s transfer safeguards</a> or ask us for details.</p>
 
-<h2>Changes</h2>
-<p>If the game changes (for example if ads or purchases are added), we update this page first. The date at the top shows the latest version.</p>
+<h2>Age and your rights</h2>
+<p>The game is intended for players aged 13 and over. It is not directed at children under 13. If you cannot give valid consent yourself, ask a parent or guardian before making a choice.</p>
+<p>You may request access, correction, erasure, restriction or portability of your data, object to processing based on legitimate interests and withdraw consent. To exercise your rights or request deletion, email <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> and name Tiny Delivery. You may complain to a data protection authority. Only you can erase a save stored exclusively on your device. For data held independently by a store or an advertising provider, you can also use its privacy controls.</p>
+<p class="small"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng">GDPR</a> · <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html">Section 25 TDDDG</a> · <a href="#de" lang="de">Deutsch</a></p>
 </section>
 
 <section class="lang" id="de" lang="de">
 <h1>Tiny Delivery – Datenschutzerklärung</h1>
-<p class="small">Stand: 4. Dezember 2026</p>
-
-<p>Tiny Delivery („das Spiel“, Paket <code>com.acidsstudio.tinydelivery</code>) wird von Acids Studio veröffentlicht.
-Diese Seite erklärt, welche Daten beim Spielen verarbeitet werden.</p>
+<p class="small">Stand 12. Dezember 2026 · <a href="#en" lang="en">Read in English</a></p>
+<p>Du kannst offline Pakete laden, ausliefern und deine Firma ausbauen. Du brauchst kein Spielkonto. Ob es Werbung oder Käufe gibt, hängt von deiner Version und Region ab. Fehlen diese Funktionen in deiner Version, sind auch die dazugehörigen Dienste inaktiv.</p>
 
 <h2>Verantwortlich</h2>
-<p>Acids Studio, die Games-Marke von Acids Media, Jan Saurer<br>E-Mail: <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a><br>Anschrift und weitere Angaben: <a href="https://acidsmedia.de/impressum.html">Impressum</a></p>
+<p>Acids Studio, die Games-Marke von Acids Media, Jan Saurer<br>
+<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a> · <a href="https://acidsmedia.de/impressum.html">Anschrift und Impressum</a><br>
+Android-Paket <code>com.acidsstudio.tinydelivery</code></p>
 
-<h2>Kurz gesagt</h2>
-<ul>
-  <li>Das Spiel hat kein Konto und keine Anmeldung. Wir fragen nicht nach Name, E-Mail-Adresse, Kontakten, Fotos oder Standort.</li>
-  <li>Das Spiel enthält keine Werbung, keine In-App-Käufe und keine Analyse- oder Tracking-Dienste.</li>
-  <li>Dein Spielstand (Aufträge, Sterne, Münzen, Fahrzeuge, Upgrades, Lackierungen, Tagesschicht, Wochenliga und Einstellungen wie Ton, Steuerung und Grafik) liegt nur auf deinem Gerät.</li>
-  <li>Das Spiel braucht kein Internet und sendet nichts an uns. Wir betreiben keine eigenen Server, die Daten von dir sammeln.</li>
-  <li>Die Wochenliga vergleicht dich mit computergesteuerten Kurieren. Deine Ergebnisse werden nirgendwohin gesendet und kein anderer Spieler sieht sie.</li>
-  <li>Das Spiel richtet sich nicht an Kinder unter 13 Jahren.</li>
-</ul>
+<h2>Was auf deinem Gerät bleibt</h2>
+<p>Dein Spielstand enthält Fortschritt, Guthaben, Fahrzeuge, Ausbauten, Designs, Sammlung, Schicht, Liga, Bestzeiten, Sprache und weitere Einstellungen. Die Kuriere in der Wochenliga werden vom Computer gesteuert. Wir veröffentlichen deine Ergebnisse nicht. Das Spiel kann lokal mitzählen, wie oft du den Shop öffnest, ein Video ansiehst oder einen Kauf abschließt. Wir übertragen diese Zähler und deinen Spielstand an keinen Analysedienst des Studios.</p>
+<p>Wenn du die App-Daten löschst oder das Spiel deinstallierst, gehen diese lokalen Daten und dein Fortschritt verloren. Behalte den Spielstand, wenn du weiterspielen willst. Dauerhafte Käufe lassen sich über den Store gesondert wiederherstellen.</p>
 
-<h2>Engine und Store</h2>
-<p>Das Spiel ist mit der Unity-Engine gebaut. Unity Technologies kann einfache technische Daten aus der App erhalten (etwa
-Gerätemodell, Betriebssystem und Absturzinformationen), damit die Engine funktioniert. Das Spiel wird über Google Play verteilt;
-Google verarbeitet Daten für Downloads und Updates nach eigener Datenschutzerklärung:
-<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+<h2>Werbung und deine Entscheidung</h2>
+<p>Versionen mit Werbung nutzen Google AdMob. Du entscheidest, ob du ein Video für einen Vorteil im Spiel ansiehst. Zwischen Lieferungen können außerdem Anzeigen erscheinen. „Werbefrei“ entfernt diese Unterbrechungen. Freiwillige Videos bleiben verfügbar, wenn sie angeboten werden.</p>
+<p>Vor einer Anzeigenanfrage prüft das Spiel die Datenschutzvorgaben über Googles User Messaging Platform (UMP). Wo eine Entscheidung erforderlich ist, erklärt ein Dialog die Zwecke und Partner. Du kannst einwilligen, ablehnen oder deine Auswahl anpassen und weiterspielen. Unter <strong>Optionen → Datenschutz → Datenschutzoptionen</strong> kannst du deine Einwilligung prüfen und widerrufen, wenn diese Funktion für dich verfügbar ist. Die Auswahl wird auf dem Gerät gespeichert. Ein Widerruf wirkt für die Zukunft. Je nach Region und Auswahl können eingeschränkte, nicht personalisierte oder gar keine Anzeigen erscheinen.</p>
+<p>Google und die im Dialog genannten Werbepartner können die IP-Adresse, aus der sich die ungefähre Region ableiten lässt, die Werbe-ID, die App-Set-ID, gegebenenfalls weitere Geräte- oder Kontokennungen, Geräte- und App-Informationen, Einwilligungssignale, Anzeigenaufrufe, Berührungen, Videoabschlüsse sowie Diagnose- und Leistungsdaten verarbeiten. Das dient der Auswahl, Auslieferung und Messung von Werbung, der Begrenzung von Wiederholungen, der Gewährung der versprochenen Belohnung, der Sicherheit und dem Schutz vor Betrug. Tiny Delivery fragt keine Geräteberechtigung für GPS oder Standort ab. Die Erfassung des Gerätestandorts im Werbe-SDK ist ausgeschaltet.</p>
+<p>Unter iOS regelt Apples App Tracking Transparency (ATT) gegebenenfalls gesondert, ob Aktivitäten über Apps und Websites anderer Unternehmen hinweg verfolgt werden dürfen. Du kannst ablehnen und weiterspielen. Deine Wahl lässt sich in den Geräteeinstellungen unter <strong>Datenschutz &amp; Sicherheit → Tracking</strong> ändern.</p>
+<p>Weitere Informationen findest du bei Google zur <a href="https://policies.google.com/technologies/partner-sites?hl=de">Datennutzung in Partner-Apps</a> und zur <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure?hl=de">Datenverarbeitung durch das Android-Werbe-SDK</a>.</p>
 
-<h2>Speicherung und Löschung</h2>
-<p>Dein Spielstand liegt auf deinem Gerät und wird gelöscht, wenn du die App-Daten löschst oder das Spiel deinstallierst. Da wir
-keine personenbezogenen Daten auf eigenen Servern speichern, gibt es dort nichts zu löschen. Du kannst uns trotzdem jederzeit schreiben.</p>
+<h2>Käufe</h2>
+<p>Die Zahlung läuft über Google Play oder unter iOS über Apples App Store. Mit optionalen Einmalkäufen kannst du Werbung zwischen Aufträgen entfernen oder Lackierungen freischalten. Wir erhalten keine Karten- oder Bankdaten. Das Spiel prüft die Angaben des Stores zum Produkt, Kaufstatus und Kaufnachweis, um Käufe zu bestätigen, freizuschalten, wiederherzustellen und Erstattungen zu erkennen. Wir führen keine eigene Kunden- oder Belegdatenbank. Der Store verwaltet den Kaufverlauf nach seinen Regeln. Wenn du deinen Spielstand löschst, bleibt der Kaufverlauf beim Store erhalten.</p>
+<p>Nutze zum Wiederherstellen dasselbe Store-Konto, verbinde dich mit dem Internet und wähle in einer Version mit Käufen <strong>Optionen → Käufe wiederherstellen</strong>. Sende uns bitte keine Zahlungsdaten oder Kaufcodes.</p>
 
-<h2>Kinder</h2>
-<p>Das Spiel ist für Spielerinnen und Spieler ab 13 Jahren gedacht und richtet sich nicht an Kinder.</p>
+<h2>Spieltechnik, Downloads und Links</h2>
+<p>Das Spiel nutzt die Unity-Engine. Für Betrieb und Stabilität kann Unity technische Informationen wie Gerätetyp, Betriebssystem und Leistungsdaten verarbeiten. Die Stores bearbeiten Downloads und Updates. Externe Links öffnen eine Website im Browser. Der Anbieter dieser Seite, GitHub Pages, erhält die dafür nötigen Verbindungsdaten einschließlich deiner IP-Adresse.</p>
+<p>Hier findest du die Datenschutzhinweise von <a href="https://unity.com/legal/privacy-policy">Unity</a>, <a href="https://policies.google.com/privacy?hl=de">Google</a>, <a href="https://www.apple.com/legal/privacy/de-ww/">Apple</a> und <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a>.</p>
 
-<h2>Deine Rechte</h2>
-<p>Nach der DSGVO hast du das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch
-sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Schreib uns an
-<a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>.</p>
+<h2>Zwecke, Rechtsgrundlagen und Aufbewahrung</h2>
+<p>Wo die DSGVO gilt, stützen wir die Bereitstellung des Spiels, gewünschte Käufe und vertragliche Hilfe auf Art. 6 Abs. 1 lit. b DSGVO. Für optionale Gerätezugriffe und einwilligungspflichtige Verarbeitungen wie personalisierte Werbung, soweit angeboten, gilt deine Einwilligung nach Art. 6 Abs. 1 lit. a DSGVO und in Deutschland § 25 Abs. 1 TDDDG. Unbedingt erforderliche Speicherungen und Zugriffe für ausdrücklich gewünschte Dienste fallen gegebenenfalls unter § 25 Abs. 2 TDDDG. Sicherheit, Betrugsabwehr und die Bearbeitung allgemeiner Anfragen sind unsere berechtigten Interessen nach Art. 6 Abs. 1 lit. f DSGVO. Für gesetzliche Aufbewahrungspflichten gilt Art. 6 Abs. 1 lit. c DSGVO.</p>
+<p>Wenn du uns schreibst, verwenden wir deine Adresse und Nachricht zur Beantwortung. Wir bewahren den Austausch nur so lange auf, wie es für die Anfrage, Rechtsansprüche oder gesetzliche Pflichten nötig ist. Die Anbieter informieren über ihre eigenen Fristen, etwa in <a href="https://policies.google.com/technologies/retention?hl=de">Googles Hinweisen zur Aufbewahrung</a>. Anbieter können Daten außerhalb des Europäischen Wirtschaftsraums verarbeiten, unter anderem in den USA. Soweit erforderlich, beruhen Übermittlungen auf einem Angemessenheitsbeschluss oder geeigneten Garantien wie Standardvertragsklauseln. Mehr dazu findest du bei <a href="https://policies.google.com/privacy/frameworks?hl=de">Google</a> oder auf Anfrage bei uns.</p>
 
-<h2>Änderungen</h2>
-<p>Ändert sich das Spiel (zum Beispiel durch Werbung oder Käufe), passen wir diese Seite vorher an. Das Datum oben zeigt die aktuelle Fassung.</p>
+<h2>Alter und deine Rechte</h2>
+<p>Das Spiel richtet sich an Personen ab 13 Jahren. Wenn du noch nicht selbst wirksam einwilligen kannst, frage vor der Entscheidung deine Eltern oder eine erziehungsberechtigte Person.</p>
+<p>Du kannst Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit verlangen, der Verarbeitung aus berechtigten Interessen widersprechen und Einwilligungen widerrufen. Für Anfragen und Löschwünsche schreibe mit dem Spielnamen Tiny Delivery an <a href="mailto:acidsstudio@gmail.com">acidsstudio@gmail.com</a>. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren. Einen ausschließlich auf deinem Gerät gespeicherten Spielstand kannst nur du selbst löschen. Für Daten, die Stores oder Werbepartner eigenständig verarbeiten, stehen dir auch deren Datenschutzoptionen offen.</p>
+<p class="small"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj/deu">DSGVO</a> · <a href="https://www.gesetze-im-internet.de/ttdsg/__25.html">§ 25 TDDDG</a> · <a href="#en" lang="en">English</a></p>
 </section>
 </main>
 </body>
